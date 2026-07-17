@@ -1,0 +1,144 @@
+/* Tipografía Roboto */
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Regular.ttf') format('truetype');
+  font-weight: normal;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+
+/* Estilos generales */
+body {
+  font-family: 'Roboto', Arial, sans-serif; /* tipografía moderna */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #222; /* mejor contraste */
+  padding-top: 100px; /* espacio para el header fijo */
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Encabezado fijo */
+header {
+  background: #800000; /* rojo vino */
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  position: fixed;   /* hace que quede fijo */
+  top: 0;            /* pegado arriba */
+  left: 0;
+  width: 100%;       /* ocupa todo el ancho */
+  z-index: 1000;     /* se asegura de estar encima del contenido */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* Navegación */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* se ajusta en pantallas pequeñas */
+  margin: 10px 0 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease; /* animación suave */
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: #ffd700; /* dorado al pasar el mouse */
+}
+
+/* Secciones */
+section {
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #800000;
+  border-bottom: 2px solid #800000;
+  padding-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+/* Artículos */
+article h3 {
+  color: #444;
+  margin-top: 20px;
+}
+
+div {
+  margin-bottom: 20px;
+}
+
+div h4 {
+  color: #2a4d2a; /* verde laurel para títulos secundarios */
+  margin-bottom: 5px;
+}
+
+/* Imágenes */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-top: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2); /* mejora visual */
+}
+
+/* Pie de página */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+  section {
+    margin: 10px;
+    padding: 15px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+}
